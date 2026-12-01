@@ -25,7 +25,7 @@ vendor:
 		composer:2.9.2 composer install -n
 
 tests: vendor
-	docker compose run -u $(CURRENT_UID):$(CURRENT_GID) -it --rm php ./vendor/bin/phpunit
+	docker compose run -u $(CURRENT_UID):$(CURRENT_GID) -it --rm php ./vendor/bin/paratest
 
 shell:
 	docker compose run -u $(CURRENT_UID):$(CURRENT_GID) -it --rm --entrypoint /bin/sh php
